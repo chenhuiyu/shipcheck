@@ -4,12 +4,18 @@
 
 **Codegeist 2026 entry** · Category: Apps for Software Teams · Built on Atlassian Forge
 
-> "Should this release ship?" — ShipCheck answers it with evidence, not vibes.
+[Try the local demo](#run-the-demo-no-atlassian-account-needed) · [Read the scoring logic](#how-it-works) · [Explore the sample issues](#demo-data)
 
 Every release, someone asks whether it's safe to ship — and the answer lives in
 five different places: open blockers in Jira, stale issues nobody updated,
 unassigned work, and decision docs buried in Confluence. ShipCheck pulls that
 context together into one explainable readiness score, per issue and per release.
+
+![ShipCheck   /   From an issue to a release decision](docs/workflow-overview.svg)
+
+## Try one release review
+
+Open the fictional **Aurora Checkout** project. Filter for blocked work, inspect the issue’s score deductions and compare the issue panel with the release brief. The local demo uses fixtures. Creating real Jira subtasks requires a configured Forge installation.
 
 ## What it does
 
