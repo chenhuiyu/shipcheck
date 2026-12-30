@@ -1,5 +1,7 @@
 # ShipCheck — Release Readiness Copilot for Jira
 
+[![License](https://img.shields.io/github/license/chenhuiyu/shipcheck)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/chenhuiyu/shipcheck)](https://github.com/chenhuiyu/shipcheck/commits) [![Stars](https://img.shields.io/github/stars/chenhuiyu/shipcheck?style=flat)](https://github.com/chenhuiyu/shipcheck/stargazers)
+
 **Codegeist 2026 entry** · Category: Apps for Software Teams · Built on Atlassian Forge
 
 > "Should this release ship?" — ShipCheck answers it with evidence, not vibes.
