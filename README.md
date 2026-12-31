@@ -17,6 +17,16 @@ context together into one explainable readiness score, per issue and per release
 
 Open the fictional **Aurora Checkout** project. Filter for blocked work, inspect the issue’s score deductions and compare the issue panel with the release brief. The local demo uses fixtures. Creating real Jira subtasks requires a configured Forge installation.
 
+## Read a score as a review queue
+
+In the Aurora Checkout demo, choose the issue you would bring up first at a release meeting. Write down the blocker, the person who can resolve it and the evidence needed to close it. Then read the generated brief.
+
+| If the brief says… | Check before acting |
+| --- | --- |
+| Work is blocked | Follow the dependency link and read the linked issue's status. |
+| Ownership is unclear | Distinguish a missing assignee from a missing decision maker. |
+| The release score is high | Look for a single unresolved dependency on the critical path. |
+
 ## What it does
 
 - **Release readiness score (0–100)** — blends completion % with open blockers,
