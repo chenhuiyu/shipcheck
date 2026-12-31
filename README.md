@@ -101,3 +101,7 @@ All demo content is fictional (project "Aurora Checkout", people "Maya Lin",
 ## License
 
 MIT — see LICENSE.
+
+---
+
+[Project map · 项目地图](https://github.com/chenhuiyu/chenhuiyu.github.io#项目地图--project-map) · [Skill permissions](https://github.com/chenhuiyu/openclaw-skill-safety-kit) · [Research briefs](https://github.com/chenhuiyu/crewline)
